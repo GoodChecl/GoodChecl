@@ -1,5 +1,3 @@
-[![GoodChecl Online Photo Editor & Image Tools](https://github.com/user-attachments/assets/5ef2f8ce-518c-45ba-b1f7-cf758eaea77b)](https://goodchecl.com)
-
 # GoodChecl
 
 GoodChecl is a free proper browser photo editor and 30+ image toolkit built for fast local performance directly on your device, with no uploads, no accounts, and no watermarks.
