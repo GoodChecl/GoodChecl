@@ -1,10 +1,10 @@
+[![GoodChecl Online Photo Editor & Image Tools](https://github.com/user-attachments/assets/5ef2f8ce-518c-45ba-b1f7-cf758eaea77b)](https://goodchecl.com)
+
 # GoodChecl
 
 GoodChecl is a free proper browser photo editor and 30+ image toolkit built for fast local performance directly on your device, with no uploads, no accounts, and no watermarks.
 
 **[Open GoodChecl](https://goodchecl.com)** | **[Photo Editor](https://goodchecl.com/photo-editor)** | **[3D LUT Studio](https://goodchecl.com/lut-studio)** | **[Documentation](https://goodchecl.com/photo-editor-docs)**
-
-<img width="1600" height="900" alt="GoodChecl Photo Editor with layers, masks, and split before/after preview" src="https://github.com/user-attachments/assets/d3211f49-0a6d-4281-a2ea-7ac1fb263e45" />
 
 ## Photo Editor
 
@@ -13,6 +13,8 @@ GoodChecl is a free proper browser photo editor and 30+ image toolkit built for 
 * 3D LUTs (`.cube`), RGB tone curves, HSL, color wheels, and calibration
 * Live RGB Parade and Vectorscope scopes with split before/after comparison
 * Optional Google Drive connectivity to open, save, and sync edits or presets directly from your browser
+
+<img width="1600" height="900" alt="GoodChecl Photo Editor with layers, masks, and split before/after preview" src="https://github.com/user-attachments/assets/d3211f49-0a6d-4281-a2ea-7ac1fb263e45" />
 
 <img width="1600" height="900" alt="GoodChecl full color grading with HSL, color wheels, and live RGB Parade" src="https://github.com/user-attachments/assets/a009b47f-6f32-4b58-8b2a-fe0ac83963fc" />
 
